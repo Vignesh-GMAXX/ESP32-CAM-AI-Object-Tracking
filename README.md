@@ -1,5 +1,7 @@
 # ESP32-CAM AI Object Tracking Camera
 
+> Fork of [mmm1712/ESP32-CAM-AI-Object-Tracking](https://github.com/mmm1712/ESP32-CAM-AI-Object-Tracking). The project description below is the original author's.
+
 This project is a prototype AI object-tracking camera built with an ESP32-CAM, a second ESP32, a PCA9685 servo driver, two MG995/MG996-style servos, a custom YOLO model, and 3D-printed mechanical parts.
 
 The ESP32-CAM streams live video to my laptop over Wi-Fi. Python runs a trained YOLO model to detect my custom 3D-printed target object. Then Python sends movement commands to a second ESP32, which controls the pan and tilt servos through the PCA9685 servo driver.
@@ -7,6 +9,8 @@ The ESP32-CAM streams live video to my laptop over Wi-Fi. Python runs a trained 
 The goal of this project was to connect AI object detection with real hardware movement and design my own mechanical parts instead of using a ready-made pan-tilt mount.
 
 ## Demo
+
+![Tracking demo](media/demo.gif)
 
 Project photo:
 
@@ -40,6 +44,8 @@ Camera follows the object
 * Micro screws for the ESP32-CAM module
 * 3D-printed camera mount parts
 
+Full list: [docs/parts_list.md](docs/parts_list.md)
+
 ## Wiring
 
 Basic wiring:
@@ -60,6 +66,8 @@ The servos are powered with external 5V power because servos need more current t
 See wiring diagram:
 
 ![Wiring diagram](docs/wiring_diagram.png)
+
+More notes: [docs/setup_notes.md](docs/setup_notes.md)
 
 ## 3D Printed Parts
 
